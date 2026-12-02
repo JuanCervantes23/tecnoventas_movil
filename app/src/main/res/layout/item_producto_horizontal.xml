@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="165dp"
+    android:layout_height="wrap_content"
+    android:layout_marginEnd="12dp"
+    android:background="@drawable/bg_card_blanca"
+    android:orientation="vertical"
+    android:padding="12dp">
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="120dp"
+        android:background="@drawable/bg_input_redondeado"
+        android:padding="10dp">
+
+        <ImageView
+            android:id="@+id/imgProdHorizontal"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="fitCenter" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_logo_dark"
+            android:paddingHorizontal="8dp"
+            android:paddingVertical="3dp"
+            android:text="NUEVO"
+            android:textColor="@color/tv_blanco"
+            android:textSize="9sp"
+            android:textStyle="bold" />
+
+        <ImageButton
+            android:id="@+id/btnFavHorizontal"
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+            android:layout_gravity="top|end"
+            android:background="@drawable/bg_circulo_blanco"
+            android:contentDescription="Agregar a favoritos"
+            android:padding="6dp"
+            android:scaleType="fitCenter"
+            android:src="@drawable/ic_star" />
+    </FrameLayout>
+
+    <TextView
+        android:id="@+id/txtCatProdHorizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:text="Categoría"
+        android:textColor="@color/tv_texto_secundario"
+        android:textSize="11sp" />
+
+    <TextView
+        android:id="@+id/txtNombreProdHorizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="2dp"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:text="Producto"
+        android:textColor="@color/tv_texto_principal"
+        android:textSize="14sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/txtPrecioProdHorizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="$0.00"
+        android:textColor="@color/tv_azul_primario"
+        android:textSize="14sp"
+        android:textStyle="bold" />
+</LinearLayout>

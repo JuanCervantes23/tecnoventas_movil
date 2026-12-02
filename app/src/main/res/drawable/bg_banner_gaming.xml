@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Degradado del hero (DESIGN.md): #0F172A → #111C4E → #0A1AF0 -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <gradient
+        android:angle="315"
+        android:startColor="@color/tv_azul_oscuro"
+        android:centerColor="@color/tv_azul_medio"
+        android:endColor="@color/tv_azul_primario"
+        android:type="linear" />
+    <corners android:radius="24dp" />
+</shape>

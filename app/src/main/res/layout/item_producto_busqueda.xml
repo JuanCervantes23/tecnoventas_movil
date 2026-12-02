@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="10dp"
+    android:background="@drawable/bg_card_blanca"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:padding="12dp">
+
+    <ImageView
+        android:id="@+id/imgProdBusqueda"
+        android:layout_width="68dp"
+        android:layout_height="68dp"
+        android:background="@drawable/bg_input_redondeado"
+        android:padding="8dp"
+        android:scaleType="fitCenter" />
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/txtMarcaCatBusqueda"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Apple • Laptops"
+            android:textColor="@color/tv_texto_secundario"
+            android:textSize="11sp" />
+
+        <TextView
+            android:id="@+id/txtNombreBusqueda"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:text="MacBook Air M3"
+            android:textColor="@color/tv_texto_principal"
+            android:textSize="15sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/txtDescBusqueda"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:text="Descripción breve"
+            android:textColor="@color/tv_texto_secundario"
+            android:textSize="12sp" />
+
+        <TextView
+            android:id="@+id/txtPrecioBusqueda"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="$22,999.00 MXN"
+            android:textColor="@color/tv_azul_primario"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+</LinearLayout>

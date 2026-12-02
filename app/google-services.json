@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1019740247581",
+    "project_id": "tecnoventas-app",
+    "storage_bucket": "tecnoventas-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1019740247581:android:b1a086361c5d6b9b2058f4",
+        "android_client_info": {
+          "package_name": "com.example.app_movil_tecnoventas"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyApYfShLrxzYHMYlDTRkOH4xxWjstiaCvM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

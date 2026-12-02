@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Appmoviltecnoventas"
+        tools:targetApi="31">
+
+        <activity
+            android:name=".Vista.LoginActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity android:name=".Vista.RegistroActivity" android:exported="false" />
+        <activity android:name=".Vista.MainActivity" android:exported="false" />
+        <activity android:name=".Vista.ComprarActivity" android:exported="false" />
+        <activity android:name=".Vista.BuscarActivity" android:exported="false" />
+        <activity android:name=".Vista.DetalleProductoActivity" android:exported="false" />
+        <activity android:name=".Vista.BolsaActivity" android:exported="false" />
+        <activity android:name=".Vista.CheckoutActivity" android:exported="false" />
+        <activity android:name=".Vista.PedidoConfirmadoActivity" android:exported="false" />
+        <activity android:name=".Vista.PerfilActivity" android:exported="false" />
+        <activity android:name=".Vista.EditarPerfilActivity" android:exported="false" />
+        <activity android:name=".Vista.MisPedidosActivity" android:exported="false" />
+        <activity android:name=".Vista.FavoritosActivity" android:exported="false" />
+
+    </application>
+</manifest>

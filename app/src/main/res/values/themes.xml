@@ -1,0 +1,16 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Tema claro con la paleta azul/blanco de TECNOVENTAS -->
+    <style name="Base.Theme.Appmoviltecnoventas" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/tv_azul_primario</item>
+        <item name="colorOnPrimary">@color/tv_blanco</item>
+        <item name="colorPrimaryContainer">@color/tv_azul_suave</item>
+        <item name="colorSecondary">@color/tv_azul_oscuro</item>
+        <item name="colorAccent">@color/tv_azul_primario</item>
+        <item name="android:colorBackground">@color/tv_fondo</item>
+        <item name="android:windowBackground">@color/tv_fondo</item>
+        <item name="android:textColorPrimary">@color/tv_texto_principal</item>
+        <item name="android:textColorSecondary">@color/tv_texto_secundario</item>
+    </style>
+
+    <style name="Theme.Appmoviltecnoventas" parent="Base.Theme.Appmoviltecnoventas" />
+</resources>

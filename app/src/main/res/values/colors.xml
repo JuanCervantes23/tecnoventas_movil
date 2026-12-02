@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Paleta oficial TECNOVENTAS (DESIGN.md) -->
+    <color name="tv_azul_primario">#0A1AF0</color>
+    <color name="tv_azul_hover">#0815C4</color>
+    <color name="tv_azul_oscuro">#0F172A</color>
+    <color name="tv_azul_medio">#111C4E</color>
+    <color name="tv_azul_suave">#E8EBFF</color>
+    <color name="tv_fondo">#F5F6F8</color>
+    <color name="tv_blanco">#FFFFFF</color>
+    <color name="tv_texto_principal">#111827</color>
+    <color name="tv_texto_secundario">#6B7280</color>
+    <color name="tv_texto_hint">#9CA3AF</color>
+    <color name="tv_input_fondo">#F3F4F6</color>
+    <color name="tv_borde">#E5E7EB</color>
+    <color name="tv_verde_texto">#15803D</color>
+    <color name="tv_verde_fondo">#E8F6EC</color>
+    <color name="tv_rojo_descuento">#DC2626</color>
+    <color name="tv_rojo_fondo">#FDE8E8</color>
+    <color name="tv_naranja_texto">#F97316</color>
+    <color name="tv_naranja_fondo">#FFF7ED</color>
+    <color name="tv_amarillo_estrella">#F59E0B</color>
+    <!-- Estado de la estrella de favoritos -->
+    <color name="tv_estrella_activa">#FFC107</color>
+    <color name="tv_estrella_inactiva">#9E9E9E</color>
+</resources>
